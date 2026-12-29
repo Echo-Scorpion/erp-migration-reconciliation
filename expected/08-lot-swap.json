@@ -1,0 +1,23 @@
+{
+  "status": "review",
+  "part": "0007",
+  "expected_total_ea": 4,
+  "observed_total_ea": 4,
+  "first_divergence": "M1",
+  "differences": [
+    {
+      "lot": "L1",
+      "location": "A",
+      "expected_ea": 4,
+      "replayed_ea": 0,
+      "observed_ea": 0
+    },
+    {
+      "lot": "L2",
+      "location": "A",
+      "expected_ea": 0,
+      "replayed_ea": 4,
+      "observed_ea": 4
+    }
+  ]
+}

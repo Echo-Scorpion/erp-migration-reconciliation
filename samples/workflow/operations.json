@@ -1,0 +1,63 @@
+{
+  "format": "operations/1",
+  "revision": "orders-2",
+  "scope": "Two warehouses",
+  "cutoff": "2027-01-14T10:00:00Z",
+  "complete": true,
+  "transfers": [
+    {
+      "id": "TX-1", "part": "0007", "lot": "L2",
+      "from": "North/Stores", "transit": "TRANSIT", "to": "South/Stores",
+      "dispatch": {"event": "D1", "at": "2027-01-14T08:30:00Z", "ea": "6"},
+      "receipts": [
+        {"event": "R1", "at": "2027-01-14T09:00:00Z", "ea": "4"},
+        {"event": "R2", "at": "2027-01-15T08:00:00Z", "ea": "2"}
+      ],
+      "observed": {"shipped": "6", "received": "4", "in_transit": "2"}
+    }
+  ],
+  "purchases": [
+    {
+      "id": "PO-1/1", "part": "0007", "ordered_ea": "100", "returns_reopen": false,
+      "receipts": [
+        {"request": "K-1", "reply": "received", "event": "P1", "at": "2027-01-14T08:00:00Z",
+         "unit_revision": "terms-17", "qty": "75", "unit": "EA", "lot": "L1", "location": "North/Stores", "condition": "accepted"},
+        {"request": "K-2", "reply": "received", "event": "P2", "at": "2027-01-14T08:05:00Z",
+         "unit_revision": "terms-17", "qty": "5", "unit": "EA", "lot": "L1", "location": "North/Hold", "condition": "quarantine"}
+      ],
+      "changes": [],
+      "observed": {"received": "80", "accepted": "75", "quarantine": "5", "rejected": "0", "returned": "0", "outstanding": "20"}
+    },
+    {
+      "id": "PO-2/1", "part": "0007", "ordered_ea": "6", "returns_reopen": true,
+      "receipts": [
+        {"request": "K-3", "reply": "lost", "event": "G1", "at": "2027-01-14T08:15:00Z",
+         "unit_revision": "terms-16", "qty": "1", "unit": "BOX", "lot": "L2", "location": "North/Stores", "condition": "accepted"}
+      ],
+      "changes": [],
+      "observed": {"received": "6", "accepted": "6", "quarantine": "0", "rejected": "0", "returned": "0", "outstanding": "0"}
+    }
+  ],
+  "recoveries": [
+    {"request": "K-3", "event": "G1", "revision": "receipt-3", "commits": 1, "before_restart": "6", "after_restart": "6"}
+  ],
+  "production": [
+    {
+      "id": "WO-1", "output_part": "FG", "bom_revision": "BOM-A", "planned_ea": "2",
+      "materials": [
+        {
+          "part": "0007", "per_output": "2", "wip": "South/WIP",
+          "staged": [{"event": "ST1", "at": "2027-01-14T09:15:00Z", "lot": "L2", "location": "South/Stores", "ea": "4"}],
+          "consumed": [{"event": "USE1", "at": "2027-01-14T09:20:00Z", "lot": "L2", "ea": "2"}],
+          "scrap": [{"event": "SC1", "at": "2027-01-14T09:25:00Z", "lot": "L2", "location": "South/Scrap", "ea": "1"}],
+          "observed": {"staged": "4", "consumed": "2", "scrap": "1", "wip": "1"}
+        }
+      ],
+      "outputs": [
+        {"event": "MAKE1", "at": "2027-01-14T09:40:00Z", "lot": "OUT-1", "location": "South/Finished", "ea": "1",
+         "inputs": [{"part": "0007", "event": "USE1"}]}
+      ],
+      "observed": {"produced": "1", "remaining": "1"}
+    }
+  ]
+}

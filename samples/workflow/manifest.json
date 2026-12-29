@@ -1,0 +1,22 @@
+{
+  "format": "stock-exports/1",
+  "scope": "Two warehouses",
+  "cutoff": "2027-01-14T10:00:00Z",
+  "mapping_revision": "MAP-3",
+  "operations_required": true,
+  "operations_ids": ["PO-1/1", "PO-2/1", "TX-1", "WO-1"],
+  "parts": {
+    "0007": {
+      "scale": 0, "units": {"EA": 1, "BOX": 12},
+      "lots": ["L1", "L2"],
+      "locations": ["North/Stores", "North/Hold", "TRANSIT", "South/Stores", "South/WIP", "South/Scrap"]
+    },
+    "FG": {"scale": 0, "units": {"EA": 1}, "lots": ["OUT-1"], "locations": ["South/Finished"]}
+  },
+  "files": {
+    "opening": {"rows": 0, "complete": true, "export_id": "OPEN-1"},
+    "source": {"rows": 10, "complete": true, "export_id": "JOURNAL-1"},
+    "target": {"rows": 10, "complete": true, "export_id": "IMPORT-1"},
+    "observed": {"rows": 6, "complete": true, "export_id": "COUNT-1"}
+  }
+}

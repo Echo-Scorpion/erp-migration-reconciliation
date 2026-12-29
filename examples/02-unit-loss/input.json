@@ -1,0 +1,38 @@
+{
+  "part": "0007",
+  "cutoff": "2027-01-14T10:00:00Z",
+  "units": {
+    "EA": 1,
+    "BOX": 12
+  },
+  "opening": [],
+  "source": [
+    {
+      "event": "M1",
+      "at": "2027-01-11T10:00:00Z",
+      "lot": "L1",
+      "from": null,
+      "to": "A",
+      "qty": 2,
+      "unit": "BOX"
+    }
+  ],
+  "target": [
+    {
+      "event": "M1",
+      "at": "2027-01-11T10:00:00Z",
+      "lot": "L1",
+      "from": null,
+      "to": "A",
+      "qty": 2,
+      "unit": "EA"
+    }
+  ],
+  "observed": [
+    {
+      "lot": "L1",
+      "location": "A",
+      "ea": 2
+    }
+  ]
+}

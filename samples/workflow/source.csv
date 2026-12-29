@@ -1,0 +1,11 @@
+event,part,lot,from,to,qty,unit,unit_revision,at
+P1,0007,L1,,North/Stores,75,EA,terms-17,2027-01-14T08:00:00Z
+P2,0007,L1,,North/Hold,5,EA,terms-17,2027-01-14T08:05:00Z
+G1,0007,L2,,North/Stores,1,BOX,terms-16,2027-01-14T08:15:00Z
+D1,0007,L2,North/Stores,TRANSIT,6,EA,terms-17,2027-01-14T08:30:00Z
+R1,0007,L2,TRANSIT,South/Stores,4,EA,terms-17,2027-01-14T09:00:00Z
+ST1,0007,L2,South/Stores,South/WIP,4,EA,terms-17,2027-01-14T09:15:00Z
+USE1,0007,L2,South/WIP,,2,EA,terms-17,2027-01-14T09:20:00Z
+SC1,0007,L2,South/WIP,South/Scrap,1,EA,terms-17,2027-01-14T09:25:00Z
+MAKE1,FG,OUT-1,,South/Finished,1,EA,terms-17,2027-01-14T09:40:00Z
+R2,0007,L2,TRANSIT,South/Stores,2,EA,terms-17,2027-01-15T08:00:00Z

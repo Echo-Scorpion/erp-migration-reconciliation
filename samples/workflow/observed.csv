@@ -1,0 +1,7 @@
+part,lot,location,ea
+0007,L1,North/Stores,75
+0007,L1,North/Hold,5
+0007,L2,TRANSIT,2
+0007,L2,South/WIP,1
+0007,L2,South/Scrap,1
+FG,OUT-1,South/Finished,1

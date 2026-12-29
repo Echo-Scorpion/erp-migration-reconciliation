@@ -1,0 +1,15 @@
+{
+  "revision": "terms-17",
+  "units": {"0007": {"EA": 1, "BOX": 12}, "FG": {"EA": 1}},
+  "revisions": {"terms-16": {"0007": {"EA": 1, "BOX": 6}}},
+  "expected_close": {
+    "0007": [
+      {"lot": "L1", "location": "North/Stores", "ea": "75"},
+      {"lot": "L1", "location": "North/Hold", "ea": "5"},
+      {"lot": "L2", "location": "TRANSIT", "ea": "2"},
+      {"lot": "L2", "location": "South/WIP", "ea": "1"},
+      {"lot": "L2", "location": "South/Scrap", "ea": "1"}
+    ],
+    "FG": [{"lot": "OUT-1", "location": "South/Finished", "ea": "1"}]
+  }
+}

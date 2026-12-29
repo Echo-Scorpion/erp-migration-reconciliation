@@ -1,0 +1,8 @@
+{
+  "status": "match",
+  "part": "0007",
+  "expected_total_ea": 24,
+  "observed_total_ea": 24,
+  "first_divergence": null,
+  "differences": []
+}

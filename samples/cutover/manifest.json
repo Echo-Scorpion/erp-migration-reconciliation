@@ -1,0 +1,42 @@
+{
+  "format": "stock-exports/1",
+  "scope": "North",
+  "cutoff": "2027-01-14T10:00:00Z",
+  "mapping_revision": "2027-Q1",
+  "parts": {
+    "0007": {
+      "scale": 0,
+      "units": {
+        "EA": 1,
+        "BOX": 12
+      },
+      "locations": [
+        "A",
+        "B",
+        "C",
+        "TRANSIT"
+      ],
+      "lots": [
+        "L1"
+      ]
+    }
+  },
+  "files": {
+    "opening": {
+      "rows": 1,
+      "complete": true
+    },
+    "source": {
+      "rows": 1,
+      "complete": true
+    },
+    "target": {
+      "rows": 1,
+      "complete": true
+    },
+    "observed": {
+      "rows": 2,
+      "complete": true
+    }
+  }
+}

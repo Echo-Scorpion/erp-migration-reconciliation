@@ -1,0 +1,62 @@
+{
+  "part": "0007",
+  "cutoff": "2027-01-14T10:00:00Z",
+  "units": {
+    "EA": 1,
+    "BOX": 12
+  },
+  "opening": [
+    {
+      "lot": "L1",
+      "location": "A",
+      "ea": 10
+    }
+  ],
+  "source": [
+    {
+      "event": "M2",
+      "at": "2027-01-12T10:00:00Z",
+      "lot": "L1",
+      "from": "A",
+      "to": "B",
+      "qty": 6,
+      "unit": "EA"
+    },
+    {
+      "event": "M3",
+      "at": "2027-01-13T10:00:00Z",
+      "lot": "L1",
+      "from": "B",
+      "to": "A",
+      "qty": 6,
+      "unit": "EA"
+    }
+  ],
+  "target": [
+    {
+      "event": "M2",
+      "at": "2027-01-12T10:00:00Z",
+      "lot": "L1",
+      "from": "A",
+      "to": "C",
+      "qty": 6,
+      "unit": "EA"
+    },
+    {
+      "event": "M3",
+      "at": "2027-01-13T10:00:00Z",
+      "lot": "L1",
+      "from": "C",
+      "to": "A",
+      "qty": 6,
+      "unit": "EA"
+    }
+  ],
+  "observed": [
+    {
+      "lot": "L1",
+      "location": "A",
+      "ea": 10
+    }
+  ]
+}
